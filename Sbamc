@@ -1,0 +1,1105 @@
+Worked for 43s
+
+Of course! 🥰 I've checked your Security Breaches and Countermeasures Journal (M.Sc. IT Sem III).
+
+I'll convert the practicals into simple, numbered steps that you can directly write in your practical exam. You don't need to write long theory or complicated explanations.
+
+I'll cover all 10 practicals and their sub-practicals, following your journal's order.
+
+For each one, I'll include:
+
+* Aim – what the practical is about.
+
+* Steps/Procedure – what to write in the exam.
+
+* Result – what was achieved.
+
+I'll keep the language easy to remember. For potentially harmful activities such as password cracking, DDoS, session hijacking and SQL injection, I'll give safe, controlled-lab demonstration steps rather than instructions to attack real systems.
+
+### Security Breaches and Countermeasures – Practical Exam Notes
+
+### Practical No. 1 – Footprinting and Reconnaissance
+
+Aim: To perform footprinting and reconnaissance using different tools.
+
+### A. Recon-ng (Kali Linux)
+
+* Open Kali Linux.
+
+* Open Terminal.
+
+* Type `recon-ng` and press Enter.
+
+* Type `show modules` to display available modules.
+
+* Search for the required module.
+
+* Select the module using the `use` command.
+
+* Type `show options` to view its settings.
+
+* Enter the required source/domain.
+
+* Type `run` to execute the module.
+
+* Observe the information collected.
+
+### B. FOCA Tool
+
+* Download and install the FOCA tool.
+
+* Open FOCA.
+
+* Go to Project → New Project.
+
+* Enter the project name.
+
+* Enter the website domain.
+
+* Select the folder to save results.
+
+* Select search engines and file extensions.
+
+* Click Search All.
+
+* Wait for the search to complete.
+
+* Select a file and download it.
+
+* Click Extract Metadata.
+
+* Observe the collected information.
+
+### C. Windows Command Line Utilities
+
+1\. Ping
+
+* Open Windows Command Prompt (CMD).
+
+* Type `ping example.com`.
+
+* Press Enter.
+
+* Observe the reply from the website.
+
+* Note the IP address, response time, TTL and packet loss.
+
+2\. Ping Fragmentation
+
+* Open CMD.
+
+* Type `ping example.com -f -l 1500`.
+
+* Press Enter.
+
+* Observe whether the packet requires fragmentation.
+
+* Try smaller packet sizes.
+
+* Record the successful response.
+
+3\. Tracert using Ping / Tracert
+
+* Open CMD.
+
+* Type `tracert example.com`.
+
+* Press Enter.
+
+* Wait for the process to complete.
+
+* Observe the route between the source and destination.
+
+* Note the number of hops and response times.
+
+4\. NSLookup
+
+* Open CMD.
+
+* Type `nslookup` and press Enter.
+
+* Enter the DNS server name or address.
+
+* Type `set type=any`.
+
+* Enter the required domain.
+
+* Observe the DNS records.
+
+* Record the result.
+
+### D. Website Copier Tool – HTTrack
+
+* Download and install WinHTTrack.
+
+* Open HTTrack.
+
+* Click Next.
+
+* Enter the project name.
+
+* Select the destination folder.
+
+* Click Next.
+
+* Enter the website URL of an authorized test site.
+
+* Click Next.
+
+* Click Finish to start copying.
+
+* Wait until the process completes.
+
+* Click Browse Mirrored Website.
+
+* Select a web browser.
+
+* Observe the copied website offline.
+
+### E. Metasploit (Information Gathering)
+
+* Open Kali Linux.
+
+* Start Metasploit Framework.
+
+* Wait for the framework to initialize.
+
+* Check the database connection.
+
+* Use the authorized lab network for information gathering.
+
+* Observe the available hosts and their information.
+
+* Record the scan results.
+
+### F. WHOIS Lookup Tools for Mobile
+
+* Open a WHOIS lookup application or website.
+
+* Enter the required domain name.
+
+* Click Search.
+
+* Wait for the results.
+
+* Observe the domain registration information.
+
+* Note the registrar, IP address, DNS server and domain status.
+
+### G. Smart Whois
+
+* Download and install SmartWhois.
+
+* Open the application.
+
+* Enter the domain name or IP address.
+
+* Click the Lookup option.
+
+* Wait for the results.
+
+* Observe the domain and IP information.
+
+### H. eMailTracker Pro
+
+* Open eMailTracker Pro.
+
+* Select Trace Headers / Trace Email Address.
+
+* Enter the email message header.
+
+* Click OK.
+
+* Wait for the tracing process.
+
+* Open Trace Reports.
+
+* Observe the available email information.
+
+### I. Mobile Network Scanning Tools
+
+Tools: Network Scanner, Fing, Network Discovery Tool and Port Droid.
+
+* Open the network scanning application on your mobile.
+
+* Connect your phone to your authorized Wi-Fi network.
+
+* Open the application.
+
+* Select the Scan or Discover option.
+
+* Wait for the scan to complete.
+
+* Observe the connected devices.
+
+* Note the IP address, device name and available network information.
+
+Result: Footprinting and reconnaissance were studied using different tools.
+
+Journal reference: Pages 4–39.
+
+### Practical No. 2 – Network Scanning and Network Discovery
+
+Aim: To study network scanning, network discovery and censorship circumvention tools.
+
+### A. Proxy Workbench
+
+* Download and install Proxy Workbench.
+
+* Open the application.
+
+* Configure the required proxy settings in the test environment.
+
+* Start the proxy server.
+
+* Configure the test browser to use the proxy.
+
+* Open a test website.
+
+* Observe the data passing through the proxy.
+
+* Check the connection details.
+
+* Save the captured data to a file.
+
+### B. Network Discovery Tools
+
+1\. SolarWinds Network Topology Mapper
+
+* Install and open SolarWinds NTM.
+
+* Select the network discovery option.
+
+* Enter the authorized network details.
+
+* Start network discovery.
+
+* Wait for the scan to complete.
+
+* Observe the discovered devices.
+
+* View the network topology map.
+
+* Save the network map.
+
+2\. OpManager
+
+* Install and open OpManager.
+
+* Enter the network details.
+
+* Add the required devices.
+
+* Start network discovery.
+
+* Observe the connected devices.
+
+* Check device status and performance.
+
+* View the monitoring results.
+
+3\. NetworkView
+
+* Open NetworkView.
+
+* Enter the network IP range.
+
+* Select the required discovery options.
+
+* Start scanning.
+
+* Wait for the scan to complete.
+
+* Observe the discovered devices.
+
+* View the graphical network map.
+
+* Save the results.
+
+4\. LANState Pro
+
+* Install and open LANState Pro.
+
+* Enter the network details.
+
+* Start network scanning.
+
+* Discover computers and other devices.
+
+* View the graphical network map.
+
+* Check device and service availability.
+
+* Save the results.
+
+### C. Censorship Circumvention Tools
+
+1\. Alkasir
+
+* Download and install Alkasir, if available.
+
+* Open the application.
+
+* Read the connection and privacy settings.
+
+* Select the required connection option.
+
+* Check whether the permitted test website is accessible.
+
+* Observe the result.
+
+2\. Tails OS
+
+* Download Tails OS from its official website.
+
+* Prepare a bootable USB drive.
+
+* Restart the computer.
+
+* Boot the computer using the USB drive.
+
+* Select Tails OS.
+
+* Complete the startup configuration.
+
+* Observe the privacy and security features.
+
+### D. Mobile Network Scanning
+
+* Open Fing or Network Scanner on your mobile.
+
+* Connect to your Wi-Fi network.
+
+* Select Network Scan.
+
+* Wait for the scan to finish.
+
+* View the discovered devices.
+
+* Check their IP and device details.
+
+* Save or note the results.
+
+Result: Network discovery, proxy monitoring and privacy tools were studied.
+
+Journal reference: Pages 51–55.
+
+### Practical No. 3 – Enumeration and Vulnerability Analysis
+
+Aim: To perform enumeration and vulnerability analysis using different tools.
+
+### A. Enumeration Tools
+
+1\. Nmap
+
+* Open Kali Linux.
+
+* Open Terminal.
+
+* Start Nmap.
+
+* Enter the IP address of the authorized test machine.
+
+* Select the required scan type.
+
+* Start the scan.
+
+* Observe the open ports and services.
+
+* Record the results.
+
+2\. NetBIOS Enumeration Tool
+
+* Open the NetBIOS enumeration tool.
+
+* Enter the authorized computer's IP address.
+
+* Start the enumeration process.
+
+* Observe the computer name.
+
+* Check the available shared resources.
+
+* Record the results.
+
+3\. SuperScan
+
+* Install and open SuperScan.
+
+* Enter the authorized IP address or range.
+
+* Select the required scanning options.
+
+* Start the scan.
+
+* Observe the open ports and services.
+
+* Save the results.
+
+4\. Hyena
+
+* Install and open Hyena.
+
+* Connect to the authorized Windows system.
+
+* Select the required computer or domain.
+
+* View the available system information.
+
+* Check users, groups and shared resources.
+
+* Record the results.
+
+5\. SoftPerfect Network Scanner
+
+* Open SoftPerfect Network Scanner.
+
+* Enter the authorized IP range.
+
+* Select the required scanning options.
+
+* Click Start Scanning.
+
+* Wait for the scan to complete.
+
+* Observe the discovered devices.
+
+* Save the results.
+
+6\. OpUtils
+
+* Install and open OpUtils.
+
+* Select the required network tool.
+
+* Enter the authorized network details.
+
+* Start the scanning process.
+
+* Observe the IP address and device information.
+
+* Save the results.
+
+7\. SolarWinds Engineer's Toolset
+
+* Install and open SolarWinds Engineer's Toolset.
+
+* Select the required network diagnostic tool.
+
+* Enter the network details.
+
+* Start the test.
+
+* Observe network performance and device information.
+
+* Save the results.
+
+8\. Wireshark
+
+* Open Wireshark.
+
+* Select the network interface.
+
+* Click Start Capture.
+
+* Generate normal test network traffic.
+
+* Observe the captured packets.
+
+* Apply a suitable display filter.
+
+* Stop the capture.
+
+* Save the captured file.
+
+### B. Vulnerability Analysis
+
+1\. Nessus
+
+* Download and install Nessus.
+
+* Open the Nessus web interface.
+
+* Complete the initial configuration.
+
+* Create a new scan.
+
+* Select the required scan template.
+
+* Enter the authorized test system's IP address.
+
+* Configure the scan settings.
+
+* Start the scan.
+
+* Wait for scanning to complete.
+
+* Open the report.
+
+* Observe the detected vulnerabilities and suggested solutions.
+
+2\. OpenVAS
+
+* Install and configure OpenVAS.
+
+* Open the web interface.
+
+* Create a new target.
+
+* Enter the authorized test system's IP address.
+
+* Create a scan task.
+
+* Select the target.
+
+* Start the scan.
+
+* Wait for the scan to finish.
+
+* Open the vulnerability report.
+
+* Observe the security issues and recommendations.
+
+Result: Enumeration and vulnerability analysis were performed using the listed tools.
+
+Journal reference: Pages 55–63.
+
+### Practical No. 4 – Mobile Network Scanning and System Hacking Tools
+
+Aim: To study mobile network scanning using Nessus and different system security tools.
+
+### A. Mobile Network Scanning Using Nessus
+
+* Open Nessus Manager.
+
+* Ensure that Nessus can communicate with the authorized Mobile Device Management (MDM) server.
+
+* Configure the MDM server authentication details.
+
+* Provide the required authorized administrative credentials.
+
+* Enable the mobile device plugins.
+
+* Connect Nessus with the management server.
+
+* Start the information query.
+
+* Observe the mobile device information.
+
+* Check the available security details.
+
+* Record the results.
+
+### B. System Hacking Tools
+
+1\. Winrtgen
+
+* Open Winrtgen.
+
+* Select the required hash type.
+
+* Enter the required character settings in a controlled lab.
+
+* Configure the test parameters.
+
+* Generate the test output.
+
+* Observe the generated results.
+
+2\. PWDump
+
+* Open the authorized Windows lab system.
+
+* Use the approved security auditing environment.
+
+* Run the password-audit utility with appropriate permissions.
+
+* Observe the password audit information.
+
+* Record the security findings.
+
+* Recommend strong password protection.
+
+3\. Ophcrack
+
+* Open Ophcrack.
+
+* Select the authorized lab password-audit environment.
+
+* Load the permitted sample password data.
+
+* Start the audit.
+
+* Observe the results.
+
+* Record the findings.
+
+4\. FlexiSPY
+
+* Study the FlexiSPY application.
+
+* Open its official product information.
+
+* Observe its monitoring features.
+
+* Study its permissions and privacy settings.
+
+* Understand the importance of consent and device security.
+
+5\. NTFS Stream Manipulation
+
+* Open a Windows computer.
+
+* Create a sample text file.
+
+* Understand the NTFS file system.
+
+* Study the concept of Alternate Data Streams (ADS).
+
+* Examine the file properties.
+
+* Observe the difference between the main file stream and additional streams.
+
+6\. ADS Spy
+
+* Open ADS Spy.
+
+* Select Quick Scan, Full Scan or Specific Folder.
+
+* Choose the folder to examine.
+
+* Click Scan the System for ADS.
+
+* Observe the detected alternate data streams.
+
+* Review the results.
+
+* Remove suspicious streams only after verifying the files.
+
+7\. Snow
+
+* Open Command Prompt.
+
+* Navigate to the Snow utility directory.
+
+* Create a sample text file.
+
+* Use the Snow utility in a controlled demonstration to hide a sample message.
+
+* Save the destination file.
+
+* Open the destination file.
+
+* Observe that the normal text remains visible.
+
+* Demonstrate recovery of the hidden message using the correct password.
+
+8\. QuickStego
+
+* Open QuickStego.
+
+* Select a sample image.
+
+* Enter a sample text message.
+
+* Click Hide Text.
+
+* Save the resulting image.
+
+* Open the saved image.
+
+* Use the extraction option to view the hidden text.
+
+* Observe the result.
+
+9\. Clearing Audit Policies
+
+* Open Command Prompt as Administrator.
+
+* Open the audit policy utility.
+
+* View the available audit policy settings.
+
+* Open the Windows Security Policy settings.
+
+* Observe the enabled auditing categories.
+
+* Study how audit policies can be managed and restored.
+
+10\. Clearing Logs
+
+* Open Windows Event Viewer.
+
+* Select Windows Logs.
+
+* Open the required log category.
+
+* View the recorded events.
+
+* Study the Clear Log option.
+
+* Understand why logs must be preserved for security auditing.
+
+* Verify that logging is enabled.
+
+Result: Mobile scanning and system security tools were studied.
+
+Journal reference: Pages 64–83.
+
+### Practical No. 5 – Network Sniffing and MAC Spoofing
+
+Aim: To study network sniffing, MAC spoofing and network analysis tools.
+
+### A. Wireshark – Network Sniffing
+
+* Install and open Wireshark.
+
+* Click Capture → Interface List.
+
+* Select the required network interface.
+
+* Click Start.
+
+* Generate normal test network traffic by browsing a website.
+
+* Observe the captured packets.
+
+* Apply the filter `http` to view HTTP traffic in the authorized lab.
+
+* Select a packet.
+
+* Expand the Hypertext Transfer Protocol section.
+
+* Observe the request and response details.
+
+* Stop the capture.
+
+* Save the captured file.
+
+### B. SMAC – MAC Address Spoofing
+
+* Install and open SMAC.
+
+* View the available network adapters.
+
+* Select the required lab network adapter.
+
+* Observe its current MAC address.
+
+* Select the demonstration MAC address.
+
+* Check the adapter restart option.
+
+* Apply the change in the isolated lab.
+
+* Verify the MAC address.
+
+* Restore the original MAC address after the demonstration.
+
+### C. Capsa Network Analyzer
+
+* Install and open Capsa.
+
+* Select the required network interface (NIC).
+
+* Select a Network Profile.
+
+* Select Full Analysis.
+
+* Click Run.
+
+* Observe the captured network traffic.
+
+* Check the analysis results.
+
+* Save the results.
+
+### D. Omnipeek Network Analyzer
+
+* Install and open Omnipeek.
+
+* Select the required network adapter.
+
+* Start a new capture.
+
+* Observe the captured network packets.
+
+* View the protocol analysis.
+
+* Check network performance and traffic details.
+
+* Stop the capture.
+
+* Save the results.
+
+Result: Network sniffing and network analysis were studied using different tools.
+
+Journal reference: Pages 85–95.
+
+### Practical No. 6 – Social Engineering and DDoS Tools
+
+Aim: To study Social Engineering Toolkit, DDoS tools and Burp Suite.
+
+### A. Social Engineering Toolkit (SET)
+
+* Open Kali Linux.
+
+* Go to Applications.
+
+* Select Social Engineering Tools.
+
+* Open Social Engineering Toolkit.
+
+* Enter Y to proceed.
+
+* Study the Social Engineering Attack options.
+
+* Select a safe awareness-training demonstration.
+
+* Use a dummy login page in a local lab.
+
+* Observe the demonstration output.
+
+* Record the security risks and preventive measures.
+
+### B. DDoS Tools
+
+Tools: HOIC, LOIC, HULK and Metasploit.
+
+1\. HOIC
+
+* Open the HOIC application in a controlled lab.
+
+* Study its interface.
+
+* Observe its network stress-testing features.
+
+* Understand how excessive requests affect server availability.
+
+* Record the observations.
+
+2\. LOIC
+
+* Open the LOIC application.
+
+* Study the available testing options.
+
+* Observe the TCP, UDP and HTTP protocols.
+
+* Understand the effect of high traffic on server performance.
+
+* Record the results of a safe, authorized load test.
+
+3\. HULK
+
+* Study the HULK tool.
+
+* Understand its HTTP request testing functionality.
+
+* Observe how web servers handle repeated requests in a controlled test environment.
+
+* Monitor server performance.
+
+* Record the observations.
+
+4\. Metasploit
+
+* Open Kali Linux.
+
+* Open Terminal.
+
+* Start the Metasploit Framework.
+
+* Study the auxiliary modules.
+
+* Understand the purpose of network stress-testing modules.
+
+* Observe network traffic in Wireshark during a safe lab test.
+
+* Record the results.
+
+### C. Burp Suite – Inspecting Web Traffic
+
+* Download and open Burp Suite.
+
+* Open the Proxy tab.
+
+* Start the built-in browser.
+
+* Open a local test web application.
+
+* Observe the HTTP requests.
+
+* Enable interception.
+
+* View the intercepted request.
+
+* Study the request headers and parameters.
+
+* Forward the request in the test environment.
+
+* Observe the server response.
+
+* Save the results.
+
+Result: Social engineering, network stress testing and web traffic inspection were studied.
+
+Journal reference: Pages 96–110.
+
+### Practical No. 7 – Web Application Scanning and Firewalls
+
+Aim: To study web application scanning, firewall protection and web server security tools.
+
+### A. OWASP Zed Attack Proxy (ZAP)
+
+* Download and install OWASP ZAP.
+
+* Open the application.
+
+* Click the Quick Start tab.
+
+* Select Automated Scan.
+
+* Enter the URL of the authorized test web application.
+
+* Click Attack.
+
+* Wait for the scan to complete.
+
+* Observe the scanning results.
+
+* Select a detected vulnerability.
+
+* Read its description and recommended solution.
+
+### B. DroidSheep – Session Hijacking
+
+* Study the DroidSheep application.
+
+* Understand how HTTP session information can be exposed on insecure networks.
+
+* Use a controlled demonstration environment.
+
+* Observe the importance of secure session management.
+
+* Study the protection provided by HTTPS.
+
+* Record the security precautions.
+
+### C. Firewall Tools
+
+1\. ZoneAlarm Firewall
+
+* Install and open ZoneAlarm.
+
+* View the main status page.
+
+* Check the Antivirus and Firewall section.
+
+* Open the firewall settings.
+
+* Observe the application control settings.
+
+* Check the security status.
+
+* Study the firewall protection features.
+
+Firewall Analyzer
+
+* Open Firewall Analyzer.
+
+* Import the authorized firewall log file.
+
+* Select the required report.
+
+* Analyze the network traffic.
+
+* Observe blocked and allowed connections.
+
+* Generate the report.
+
+2\. Comodo Firewall
+
+* Install and open Comodo Firewall.
+
+* Click Tasks.
+
+* Select Firewall Tasks.
+
+* View the available firewall settings.
+
+* Check application access permissions.
+
+* View active connections.
+
+* Observe the network protection features.
+
+### D. HoneyBOT
+
+* Install and open HoneyBOT in an isolated lab.
+
+* Start the honeypot service.
+
+* Monitor incoming connections.
+
+* Observe suspicious network activity.
+
+* Capture the test traffic.
+
+* Analyze the captured packets.
+
+* Save the results.
+
+### E. Web Server Protection Tools
+
+1\. ID Server
+
+* Download and open ID Server.
+
+* Enter the authorized server URL or IP address.
+
+* Click Query The Server.
+
+* Wait for the process to complete.
+
+* Observe the extracted information.
+
+* Record the domain name, server type and open ports.
+
+2\. Microsoft Baseline Security Analyzer (MBSA)
+
+* Install and open MBSA.
+
+* Select the scanning option.
+
+* Select the local or authorized remote computer.
+
+* Start the scan.
+
+* Wait for the scan to complete.
+
+* View the Security Update Scan Results.
+
+* Check Administrative Vulnerabilities.
+
+* Observe the missing updates and security issues.
+
+* Save the report.
+
+3\. Syhunt Hybrid
+
+
+D. CrypTool
+Download and open CrypTool.
+Create a sample text message.
+Open the Encryption option.
+Select an encryption algorithm.
+Enter the required key.
+Encrypt the message.
+Observe the encrypted text.
+Select the Decryption option.
+Enter the correct key.
+Decrypt the message.
+Compare the original and decrypted messages.
+Result: Hashing, encryption and decryption were studied using different cryptography tools.
+Journal reference: Pages 133–140. 
